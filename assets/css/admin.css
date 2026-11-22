@@ -1,0 +1,50 @@
+.weshareai-admin .weshareai-banner{background:#b32d2e;color:#fff;padding:14px 18px;margin:16px 0;border-radius:4px;font-size:14px;line-height:1.5}
+.weshareai-admin .weshareai-banner strong{display:block;font-size:18px;letter-spacing:.02em}
+.weshareai-admin .weshareai-status th{width:220px}
+.weshareai-admin .weshareai-inline{display:inline-block;margin-right:8px}
+.weshareai-admin .weshareai-check{display:inline-block;margin:0 14px 6px 0}
+.weshareai-admin .weshareai-picker fieldset{border:1px solid #dcdcde;margin:8px 0;padding:6px 10px}
+.weshareai-admin .weshareai-picker legend{font-weight:600;padding:0 4px}
+.weshareai-admin .weshareai-svc{display:inline-block;min-width:190px;margin:2px 8px 2px 0}
+.weshareai-admin .weshareai-picker-selected{margin:0 0 8px 18px}
+.weshareai-admin .weshareai-picker-selected li{margin:2px 0}
+.weshareai-admin .weshareai-section{margin:28px 0 8px;padding-top:6px;border-top:1px solid #c3c4c7}
+.weshareai-admin .weshareai-svc{display:inline-flex;align-items:center;gap:6px;min-width:190px;margin:2px 8px 2px 0}
+.weshareai-admin .weshareai-picker-selected li{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.weshareai-admin .weshareai-picker-selected .weshareai-name{font-weight:600}
+.weshareai-admin .weshareai-flag{background:#fcf3cf;border:1px solid #dba617;border-radius:3px;padding:1px 6px;font-size:12px}
+.weshareai-admin .weshareai-warn{background:#fcf3cf;border-left:4px solid #dba617;padding:8px 10px;margin:8px 0}
+.weshareai-admin .weshareai-warn[hidden]{display:none}
+.weshareai-admin .weshareai-adnote{background:#f6f7f7;border-left:4px solid #8c8f94;padding:8px 10px;margin:10px 0}
+.weshareai-admin .weshareai-points{list-style:disc;margin:8px 0 8px 22px}
+.weshareai-admin .weshareai-range.current{font-weight:700;text-decoration:none;color:#1d2327}
+.weshareai-admin .weshareai-bar{display:block;background:#e0e0e0;height:10px;width:100%;max-width:320px;border-radius:2px}
+.weshareai-admin .weshareai-bar span{display:block;background:#2271b1;height:10px;border-radius:2px}
+.weshareai-admin .weshareai-trend td,.weshareai-admin .weshareai-trend th{padding:4px 10px}
+.weshareai-admin .weshareai-unmeasured td{color:#787c82}
+.weshareai-admin .weshareai-dest,.weshareai-admin .weshareai-place,.weshareai-admin .weshareai-posts{max-width:520px}
+.weshareai-admin .weshareai-move,.weshareai-admin .weshareai-remove{cursor:pointer}
+.weshareai-admin .weshareai-summary{background:#fff;border:1px solid #c3c4c7;border-left:4px solid #2271b1;padding:6px 14px;margin:8px 0 0}
+.weshareai-admin .weshareai-summary ul{margin:6px 0}
+.weshareai-admin .weshareai-summary li{margin:3px 0}
+.weshareai-admin .weshareai-technical{margin:28px 0 8px;padding-top:10px;border-top:1px solid #c3c4c7}
+.weshareai-admin .weshareai-technical>summary{cursor:pointer;font-weight:600;font-size:14px;margin-bottom:10px}
+.weshareai-admin .weshareai-restore{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:10px 0}
+.weshareai-admin .weshareai-restore .description{max-width:760px}
+.weshareai-admin .weshareai-staged[hidden]{display:none}
+.weshareai-admin .weshareai-aftershare{max-width:760px}
+.weshareai-admin .weshareai-as-kinds{border:0;margin:10px 0 4px;padding:0}
+.weshareai-admin .weshareai-as-kinds label{display:inline-block;margin-right:22px}
+.weshareai-admin [data-as-panel][hidden],.weshareai-admin #weshareai-as-options[hidden]{display:none}
+.weshareai-admin .weshareai-field-error{display:block;color:#b32d2e;margin-top:3px;font-size:13px}
+.weshareai-admin .weshareai-field-error[hidden]{display:none}
+.weshareai-admin input[aria-invalid="true"]{border-color:#b32d2e;box-shadow:0 0 0 1px #b32d2e}
+.weshareai-admin .weshareai-as-preview{margin:14px 0 8px}
+.weshareai-admin .weshareai-as-dialog{background:#2c3338;color:#fff;border-radius:6px;padding:18px 20px;max-width:420px;margin-top:6px;text-align:center}
+.weshareai-admin .weshareai-as-dialog .weshareai-as-pv-message{font-size:15px;margin:0 0 12px;color:#fff;overflow-wrap:anywhere}
+.weshareai-admin .weshareai-as-dialog .weshareai-as-empty{color:#a7aaad}
+.weshareai-admin .weshareai-as-dialog .weshareai-as-pv-button{cursor:default;margin-bottom:8px;background:#2271b1 !important;border-color:#2271b1 !important;color:#fff !important;opacity:1 !important;text-shadow:none !important}
+.weshareai-admin .weshareai-as-dialog .weshareai-as-pv-button[hidden]{display:none}
+.weshareai-admin .weshareai-as-dialog .description{color:#c3c4c7;margin:6px 0 0;font-size:12px}
+.weshareai-admin .weshareai-legacy-style{background:#f6f7f7;border-left:4px solid #8c8f94;padding:6px 12px;margin:8px 0}
+.weshareai-admin .weshareai-legacy-style[hidden]{display:none}
