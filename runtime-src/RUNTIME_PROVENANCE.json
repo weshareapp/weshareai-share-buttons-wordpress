@@ -1,0 +1,25 @@
+{
+  "version": "15.1.0",
+  "source_repository": "weshareapp/weshareai-sharing-runtime",
+  "source_commit": "39a0cf8628363e12d13a6a54babec7ead34d01d7",
+  "wordpress_base_commit": "5200b92cba55f56ff4a378e4389cab89156aba1b",
+  "source_normalisation": "UTF-8, LF, one final newline",
+  "sha256": {
+    "runtime-src/button.js": "f03fbc1b41f933ef46a38c455253402774f933437b823b134694761660413e2f",
+    "runtime-src/button.css": "4bb26b055d0e4467c684101e2faf70818724a4316c626e5a8c1cc150bf4e8dab",
+    "runtime-src/wordpress-15.0.0.js": "1617f5dec23d9db2d154c5687c7f936cb0e25269a230595d63c1ccd764e58dd6",
+    "assets/js/weshareai-runtime.js": "2357fab9a106971dbe68616a67d576db2269755227773c4589fff234e5f868a4",
+    "assets/css/weshareai-runtime.css": "afeb1bef390ee1e15ecde08f5f16df5c0096c84fb95999538b6732d8028b2f91"
+  },
+  "adaptations": [
+    "WordPress jQuery bootstrap retained; no remote jQuery or partners",
+    "Local measurement event contract, minimised URL and publisher GA forwarding retained",
+    "Existing service analytics adapter unchanged",
+    "WordPress HTTPS CTA rendering and message-only suppression retained",
+    "No hosted ad iframe, promo fallback, Signal Layer or SIP loader",
+    "GPL derivative notice and duplicate-runtime guard retained",
+    "Latest menu CSS section bundled locally; obsolete remote sprite CSS excluded",
+    "Legacy visibility rule scoped and flex menu visibility retained",
+    "Current runtime service keys regenerated"
+  ]
+}

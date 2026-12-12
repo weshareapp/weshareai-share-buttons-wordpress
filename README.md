@@ -19,7 +19,7 @@ Formerly **E-MAILiT**, **WeShareAI** builds on sharing tools trusted by publishe
 
 Modern readers don't just share links on social feeds—they send articles to **ChatGPT, Claude, Perplexity, Gemini, and Grok** to summarize, analyze, and discuss. WeShareAI combines classic social sharing with one-click AI assistant buttons in a lightweight, self-hosted WordPress plugin.
 
-| Feature | WeShareAI v15.0.0 | Legacy Cloud Share Tools |
+| Feature | WeShareAI v15.1.0 | Legacy Cloud Share Tools |
 | :--- | :--- | :--- |
 | **Runtime Architecture** | **100% Self-Hosted** (bundled in plugin) | External third-party scripts |
 | **AI Assistant Buttons** | **ChatGPT, Claude, Perplexity, Gemini, Grok** | None or paid add-ons |
@@ -72,3 +72,7 @@ Requirements & Compatibility
 WordPress: 5.5 or higher (verified up to WordPress 7.1.5)
 PHP: 7.4 or higher (verified up to PHP 8.3)
 License: GPLv2 or later
+
+
+## Release 15.1.0
+Updated bundled Universal Share Menu from sharing-runtime commit `39a0cf8628363e12d13a6a54babec7ead34d01d7`, with WordPress adaptations preserved. Runtime build sources, provenance and release checks are in `runtime-src/`, `tools/` and `tests/`. Runtime CSS is local and versioned.

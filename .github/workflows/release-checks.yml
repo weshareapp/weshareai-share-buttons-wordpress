@@ -1,0 +1,22 @@
+name: WordPress release checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Rebuild pinned derivative
+        run: |
+          node tools/build-runtime.cjs
+          git diff --exit-code -- assets/js/weshareai-runtime.js assets/css/weshareai-runtime.css
+      - name: Runtime and renderer checks
+        run: |
+          node --check assets/js/weshareai-runtime.js
+          node --test tests/runtime.test.cjs
+          find . -name '*.php' -not -path './.git/*' -print0 | xargs -0 -n1 php -l
+          php tests/renderer.php
