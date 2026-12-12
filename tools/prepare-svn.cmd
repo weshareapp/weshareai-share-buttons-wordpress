@@ -37,8 +37,9 @@ robocopy "%WESHARE_WC%\assets" "%BACKUP%-assets" /E /COPY:DAT /R:1 /W:1 /XD .svn
 if errorlevel 8 goto :fail
 echo Backup: %BACKUP%
 echo Assets backup: %BACKUP%-assets
-robocopy "%~dp0trunk" "%WESHARE_WC%\trunk" /E /COPY:DAT /R:1 /W:1 /XD .svn
-if errorlevel 8 goto :fail
+rem Copy only the explicit release manifest; Git-only or stale extraction files are ignored.
+powershell -NoProfile -Command "$ErrorActionPreference='Stop'; $m=Get-Content -Raw -LiteralPath (Join-Path $env:WESHARE_RELEASE_DIR 'manifest.json') | ConvertFrom-Json; foreach($p in $m.PSObject.Properties){$s=Join-Path $env:WESHARE_RELEASE_DIR ('trunk\'+$p.Name); $d=Join-Path $env:WESHARE_WC ('trunk\'+$p.Name); [IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($d)) | Out-Null; Copy-Item -LiteralPath $s -Destination $d -Force}"
+if errorlevel 1 goto :fail
 robocopy "%~dp0assets" "%WESHARE_WC%\assets" /E /COPY:DAT /R:1 /W:1
 if errorlevel 8 goto :fail
 rem Verify the copied release files against the packaged hashes.
