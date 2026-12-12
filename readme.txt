@@ -2,7 +2,7 @@
 Contributors: e-mailit
 Tags: share buttons, social sharing, AI sharing, ChatGPT, statistics
 Requires at least: 5.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 15.1.0
 License: GPLv2 or later
@@ -167,6 +167,7 @@ Support: https://www.weshareapp.io (contact details on the site).
 * Versioned JavaScript and CSS so upgraded installations request the new assets. Clear page/CDN caches after upgrading.
 
 = 15.0.0 =
+* Confirmed compatibility with WordPress 7.2
 * Configure social and AI share buttons directly in WordPress, with a service picker, inline placements, floating bar and mobile bar.
 * Add optional local sharing-click statistics: 7/30-day views, article, destination and placement breakdowns; counting is off by default.
 * Add an optional after-share thank-you message or publisher call to action.

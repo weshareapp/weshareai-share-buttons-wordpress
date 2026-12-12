@@ -1,0 +1,29 @@
+{
+  "source_root": "https://plugins.svn.wordpress.org/e-mailit/trunk/",
+  "capture_date": "2026-12-12",
+  "sha256": {
+    "emailit_widget.php": "889a76e8a0386a96f5eeb367ece86639a01112ea2747458f1959f7d1e3e079d3",
+    "include/class-weshareai-renderer.php": "6434f5130e5d916ab74cf6be3b3f8abaa9984eeaf2aee2d07e33bb1ea6c1579a",
+    "readme.txt": "59d2d3e14d5483404b5ef54cf0880b3bfaa0c0cbe36278d80b7cc2ff0cd54090",
+    "include/data/runtime-services.php": "1c9c3180552dc304880f90091591e0cb20385491751f62dc112aad69c7c1d8aa",
+    "assets/js/weshareai-runtime.js": "1617f5dec23d9db2d154c5687c7f936cb0e25269a230595d63c1ccd764e58dd6",
+    "LICENSE": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+    "assets/css/admin-icons.css": "fe558c63aa51c40704dab8874cabb002652923669887e995433ff0ed96df6e9a",
+    "assets/css/admin.css": "6f05e80983c0d6996cc2cc1f8b330e79386981737a8672208282bf0e838ce0ed",
+    "assets/js/admin.js": "e8a0c988ff89c3d6865ee6323706628d8a209eac75c91856895289a03503053d",
+    "assets/js/weshareai-analytics.js": "9bac5ec55035380a6917d0795a6d7da469052371db7f416d22a07b38818c32ef",
+    "assets/js/weshareai-measure.js": "710d56fadd35619a8560e32e4101299723ccb35cae63b6353aee63fd6f85c94c",
+    "changelog.txt": "907e2f4363dca9625a860009b3c40abbcc731b95db346c020476a49486ded630",
+    "emailit_post_metabox.php": "adf2a4cc7ca4db35b43aa2c1e2f93143723ef4c820e3c37a2b77ee9db9616e01",
+    "emailit_sidebar_widget.php": "2ea68af07bf3d2511c974c692c803a56a62578d873ccac8d3b2642d344248d42",
+    "include/class-weshareai-admin.php": "c379b18d993bfb36c9f9ef754f8e2aef9e9943834db5cf06b2728e75f9e1a900",
+    "include/class-weshareai-analytics.php": "2d588f1d766b81eb6e98cd5ed988d75e77dc85daae2b6ce6b866cbc4429e1e8b",
+    "include/class-weshareai-measure.php": "ee5882e46494501f1108a92355c099518c230d10501bc1eb2cf68a461a5590b8",
+    "include/class-weshareai-migration.php": "449984074ede0b6c1b47f76d76478d0a0e0ac6e8a95955f66141f7680b4db07e",
+    "include/class-weshareai-settings.php": "0965e42346e46dbbf452e988035029f76885a3396bb5ea858ad96c39ed43b238",
+    "include/data/builder-services.php": "639d1141ccda612692bbcd29fc239a540287a76d4611412ba8a9686ccf524b04",
+    "uninstall.php": "7885e69ef4a55488e6ff2baa9bebeb92d0e58425e31c4471dad1c2cd1fd31e84"
+  },
+  "readme_source": "runtime-src/svn-15.0.0-readme.txt",
+  "notes": "All 21 public SVN files were fetched and compared. Twenty match Git base 5200b92c; readme.txt retains existing SVN WordPress 7.2 compatibility metadata and its historical screenshot caption."
+}
