@@ -4,7 +4,7 @@ Tags: share buttons, social sharing, AI sharing, ChatGPT, statistics
 Requires at least: 5.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 15.0.0
+Stable tag: 15.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -152,6 +152,13 @@ Support: https://www.weshareapp.io (contact details on the site).
 10. Optional connection to the publisher's own GA4 property, shown disabled.
 
 == Changelog ==
+
+= 15.1.0 =
+* Updated the bundled Universal Share Menu to the latest shared design, with labelled tabs, improved search, keyboard navigation and responsive scrolling.
+* Updated the local menu stylesheet and destination catalogue from the reviewed hosted runtime.
+* Preserved WordPress jQuery, local click statistics, publisher GA4 forwarding and the existing service analytics adapter.
+* Preserved custom after-share messages and HTTPS CTA buttons, now with Share again navigation. No hosted ad, partner, Signal Layer or SIP loader is added.
+* Versioned JavaScript and CSS so upgraded installations request the new assets. Clear page/CDN caches after upgrading.
 
 = 15.0.0 =
 * Configure social and AI share buttons directly in WordPress, with a service picker, inline placements, floating bar and mobile bar.
@@ -727,6 +734,9 @@ Settings.
 * Initial release.
 
 == Upgrade Notice ==
+
+= 15.1.0 =
+Updated bundled Universal Share Menu and responsive layout. Existing settings, local reports and after-share CTAs are preserved. Clear page/CDN caches after updating.
 
 = 15.0.0 =
 Settings are retained. Purge page and CDN caches after upgrading to remove the old remote script. Local statistics and publisher GA4 are optional and off by default unless previously enabled explicitly. Review the measurement disclosure before enabling local statistics.

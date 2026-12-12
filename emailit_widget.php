@@ -5,7 +5,7 @@
  * Description: Share buttons for social networks and AI assistants, with optional local sharing statistics and an optional connection to your own Google Analytics 4. [<a href="admin.php?page=emailit_admin_panel.php">Settings</a>]
  * Author: WeShareAI
  * Text Domain: e-mailit
- * Version: 15.0.0
+ * Version: 15.1.0
  * Requires at least: 5.5
  * Requires PHP: 7.4
  * License: GPLv2 or later
@@ -22,7 +22,7 @@
  */
 defined('ABSPATH') or die('No direct access permitted');
 
-define('EMAILIT_VERSION', '15.0.0');
+define('EMAILIT_VERSION', '15.1.0');
 define('EMAILIT_PLUGIN_FILE', __FILE__);
 
 require_once plugin_dir_path(__FILE__) . 'include/class-weshareai-settings.php';

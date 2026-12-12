@@ -37,6 +37,7 @@ final class Weshareai_Renderer {
         if (is_feed()) {
             return;
         }
+        wp_enqueue_style(self::HANDLE, plugins_url('assets/css/weshareai-runtime.css', EMAILIT_PLUGIN_FILE), array(), EMAILIT_VERSION);
         wp_register_script(self::HANDLE, plugins_url('assets/js/weshareai-runtime.js', EMAILIT_PLUGIN_FILE), array('jquery'), EMAILIT_VERSION, true);
         wp_enqueue_script(self::HANDLE);
     }
