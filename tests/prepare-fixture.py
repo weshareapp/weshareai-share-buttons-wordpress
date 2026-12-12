@@ -5,11 +5,13 @@ wc=out/'wc';payload=out/'payload';(wc/'.svn').mkdir(parents=True);(wc/'tags').mk
 (wc/'.svn/probe').write_text('preserve working copy')
 base='5200b92cba55f56ff4a378e4389cab89156aba1b'
 paths=[p for p in subprocess.check_output(['git','ls-tree','-r','--name-only',base],cwd=root,text=True).splitlines() if p != 'README.md']
+reviewed=json.loads((root/'runtime-src/SVN_BASELINE.json').read_text())['sha256']
 baseline={}
 for p in paths:
- data=subprocess.check_output(['git','show',base+':'+p],cwd=root)
+ data=(root/'runtime-src/svn-15.0.0-readme.txt').read_bytes() if p=='readme.txt' else subprocess.check_output(['git','show',base+':'+p],cwd=root)
  text=data.decode().replace('\r\n','\n').rstrip()+'\n'
  baseline[p]=hashlib.sha256(text.encode()).hexdigest()
+ assert baseline[p]==reviewed[p],p
  target=wc/'trunk'/p;target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(data)
 for p in paths+['assets/css/weshareai-runtime.css','runtime-src/RUNTIME_PROVENANCE.json']:
  target=payload/'trunk'/p;target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(root/p,target)
