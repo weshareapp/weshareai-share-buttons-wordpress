@@ -4,7 +4,7 @@ out=pathlib.Path(sys.argv[1]);out.mkdir(parents=True,exist_ok=True)
 wc=out/'wc';payload=out/'payload';(wc/'.svn').mkdir(parents=True);(wc/'tags').mkdir();(wc/'assets').mkdir()
 (wc/'.svn/probe').write_text('preserve working copy')
 base='5200b92cba55f56ff4a378e4389cab89156aba1b'
-paths=subprocess.check_output(['git','ls-tree','-r','--name-only',base],cwd=root,text=True).splitlines()
+paths=[p for p in subprocess.check_output(['git','ls-tree','-r','--name-only',base],cwd=root,text=True).splitlines() if p != 'README.md']
 baseline={}
 for p in paths:
  data=subprocess.check_output(['git','show',base+':'+p],cwd=root)
@@ -21,4 +21,6 @@ for n in range(11,17):shutil.copyfile(root/'wordpress-org-assets'/f'screenshot-{
 for folder,name in [('trunk','manifest.json'),('assets','assets-manifest.json')]:
  values={str(p.relative_to(payload/folder)).replace('\\','/'):hashlib.sha256(p.read_bytes()).hexdigest() for p in (payload/folder).rglob('*') if p.is_file()}
  (payload/name).write_text(json.dumps(values))
+# Simulate a leftover Git-only file in an already-extracted package. It must not be copied.
+(payload/'trunk/README.md').write_text('Git-only extraction leftover')
 shutil.copyfile(root/'tools/prepare-svn.cmd',payload/'PREPARE-SVN.cmd')

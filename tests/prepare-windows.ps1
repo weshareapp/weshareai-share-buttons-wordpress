@@ -19,6 +19,7 @@ $cmd=Join-Path $testRoot 'payload\PREPARE-SVN.cmd'
 $wc=Join-Path $testRoot 'wc'
 & $cmd $wc
 if($LASTEXITCODE -ne 0){throw "CMD preparation failed: $LASTEXITCODE"}
+if((Test-Path (Join-Path $wc 'trunk\README.md')) -or (Test-Path (Join-Path $wc 'tags\15.1.0\README.md'))){throw 'Git-only file leaked into SVN release'}
 if(!(Test-Path (Join-Path $wc '.svn\probe'))){throw 'Working-copy metadata changed'}
 foreach($n in 1..10){$s=[IO.File]::ReadAllText((Join-Path $wc "assets\screenshot-$n.png"));if($s -ne "preserve-old-image-$n"){throw "Old screenshot changed: $n"}}
 foreach($n in 11..16){$a=(Get-FileHash (Join-Path $wc "assets\screenshot-$n.png")).Hash;$b=(Get-FileHash (Join-Path $testRoot "payload\assets\screenshot-$n.png")).Hash;if($a -ne $b){throw "Screenshot mismatch: $n"}}
