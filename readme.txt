@@ -150,6 +150,12 @@ Support: https://www.weshareapp.io (contact details on the site).
 8. Social and other destination breakdown; demonstration-site click counts.
 9. Click counts by button placement; demonstration-site data.
 10. Optional connection to the publisher's own GA4 property, shown disabled.
+11. Universal Share Menu: searchable social, messaging and AI destinations, with a fixed footer.
+12. Email tab with Gmail, Yahoo Mail, AOL Mail, Outlook, MailRu and Email.
+13. Blog tab with WordPress, Tumblr, LiveJournal and Blogger destinations.
+14. Copy link tab displaying the page URL ready to copy.
+15. Example after-share thank-you message (illustrative reader preview).
+16. Example after-share message with a call-to-action button (illustrative reader preview; no share is submitted and no integration settings are saved).
 
 == Changelog ==
 
